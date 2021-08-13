@@ -13,6 +13,7 @@ Before your start make sure you meet the following requirements:
 First you will need to install the **iScholar <> Moodle Authentication** plugin on your Moodle site, proceeding as follows:
 
 * Download the **iScholar <> Moodle Authentication** plugin by clicking [here](https://github.com/SistemaiScholar/moodle-ischolar_authentication/raw/main/dist/auth_ischolar-latest.zip). Save the zip file to an easily accessible folder on your computer.
+** Alternatively, you can search for and download the plugin through the Moodle plugins directory, available at https://moodle.org/plugins/index.php. 
 * Access your Moodle website by using an administrator account. 
 
 * From the left column menu, click `Site Administration`, click on the `Plugins` option and than click `Install Plugins`.
