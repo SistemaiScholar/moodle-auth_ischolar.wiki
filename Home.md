@@ -1,4 +1,4 @@
-![iScholar-logo](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/logo1.png)
+![iScholar-logo](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/logo1.png?id=1)
 # iScholar <> Moodle Authentication <br>Quick guide
 
 The **iScholar <> Moodle Authentication** integration aims to allow students and teachers to directly access Moodle from their own iScholar interfaces. This guide will demonstrate, step-by-step, the procedures for install, activate and deactivate the integration in your iScholar system and Moodle.
