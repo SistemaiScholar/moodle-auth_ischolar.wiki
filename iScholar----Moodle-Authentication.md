@@ -15,10 +15,10 @@ First you will need to install the **iScholar <> Moodle Authentication** plugin 
 * Access your Moodle website by using an administrator account. 
 
 * From the left column menu, click `Site Administration`.
-
 * Click on the `Plugins` option.
-
 * Click `Install Plugins`.
+
+![Image-1](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image1.png)
 
 * Drag the file you downloaded in the previous step to the area indicated in the figure below and click the `Install plugin from ZIP file` button.
 
