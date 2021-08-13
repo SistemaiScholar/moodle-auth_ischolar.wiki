@@ -55,9 +55,9 @@ If any of the items in the `Configuration Status` fails, check if the token in u
 
 Once the integration is enabled and correctly configured, the student and teacher panels on theirs iScholar interfaces will now display the `Moodle` item in the options menu (left column of the page). By clicking on the item, the student or teacher will be automatically authenticated and redirected to their Moodle page. 
 
-## Activating the integration
+## Deactivating the integration
 
-To disable the iScholar <> Moodle Authentication integration, go to the plugin settings page in Moodle and uncheck the Enabled option, as shown in the figure below, and click the Save Changes button. This procedure will disable integration in both Moodle and your iScholar. 
+To disable the `iScholar <> Moodle Authentication` integration, go to the plugin settings page in Moodle and uncheck the Enabled option, as shown in the figure below, and click the Save Changes button. This procedure will disable integration in both Moodle and your iScholar. 
 ![Image-11](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image11.png)
 
 Note that this procedure will not uninstall the plugin, only deactivate it. To uninstall the plugin go to `Site administration` / `Plugins` / `Plugins overview`, search for the `iScholar <> Moodle Authentication` plugin and click on `uninstall`. Keep in mind that it will only be possible to uninstall the plugin if no user account is using it as an authentication method, otherwise you must change the authentication method for those accounts first. 
