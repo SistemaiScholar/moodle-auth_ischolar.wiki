@@ -13,3 +13,18 @@ First you will need to install the **iScholar <> Moodle Authentication** plugin 
 
 * Download the **iScholar <> Moodle Authentication** plugin by clicking [here](https://github.com/SistemaiScholar/moodle-ischolar_authentication/raw/main/dist/auth_ischolar-latest.zip). Save the zip file to an easily accessible folder on your computer.
 * Access your Moodle website by using an administrator account. 
+
+* From the left column menu, click `Site Administration`.
+
+* Click on the `Plugins` option.
+
+* Click `Install Plugins`.
+
+* Drag the file you downloaded in the previous step to the area indicated in the figure below and click the `Install plugin from ZIP file` button.
+
+* Click on the `Continue` button.
+
+* If the `Current Version Information` screen appears, just click the `Continue` button at the bottom of the page.
+* If the `Plugin Verification` screen appears, just click the `Update Moodle Database Now` button.
+
+* If the screen shown below appears, click `Continue`. 
