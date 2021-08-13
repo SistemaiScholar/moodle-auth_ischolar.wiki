@@ -14,38 +14,44 @@ First you will need to install the **iScholar <> Moodle Authentication** plugin 
 * Download the **iScholar <> Moodle Authentication** plugin by clicking [here](https://github.com/SistemaiScholar/moodle-ischolar_authentication/raw/main/dist/auth_ischolar-latest.zip). Save the zip file to an easily accessible folder on your computer.
 * Access your Moodle website by using an administrator account. 
 
-* From the left column menu, click `Site Administration`.
-* Click on the `Plugins` option.
-* Click `Install Plugins`.
-
+* From the left column menu, click `Site Administration`, click on the `Plugins` option and than click `Install Plugins`.
 ![Image-1](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image1.png)
 
-* Drag the file you downloaded in the previous step to the area indicated in the figure below and click the `Install plugin from ZIP file` button.
+* Drag the file you downloaded in the previous step to the area indicated in the figure below and click the `Install plugin from ZIP file` button. 
+![Image-2](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image2.png)
 
 * Click on the `Continue` button.
+![Image-3](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image3.png)
 
-* If the `Current Version Information` screen appears, just click the `Continue` button at the bottom of the page.
-* If the `Plugin Verification` screen appears, just click the `Update Moodle Database Now` button.
+* If the `Current release information` screen appears, just click the `Continue` button at the bottom of the page.
+* If the `Plugins check` screen appears, just click the `Update Moodle Database Now` button.
+* If the `Upgrading to new version` screen appears (in case you are upgrading to a new version), click on `Continue` button. 
 
-* If the screen shown below appears, click `Continue`. 
+After the procedure described above, you will have installed the plugin. Now it will be necessary to configure it in order to establish a connection between the iScholar and Moodle systems. To do this, follow the steps below (note that iScholar systems are currently only available in Portuguese, so the following screenshots will be in that language): 
 
-After the procedure described above, you will have installed the plugin. Now it will be necessary to configure it in order to establish a connection between the iScholar and Moodle systems. To do this, follow the steps below: 
+* Access your iScholar system and from the `Administração` menu click on the `Configurações` option.
+![Image-4](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image4.png)
 
-* Access your iScholar system and from the `Administration` menu click on the `Settings` option.
+* Click the `Gerenciar tokens` button.
+![Image-5](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image5.png)
 
-* Click the `Manage tokens` button.
-
-* On the Token Management page, click the `+ register` button if there is no valid token for the `iScholar <> Moodle Authentication` service.
-* To create a new token, select the `iScholar <> Moodle Authentication` integration and optionally set an expiration date for this token. Click Save.
+* On the Token Management page, click the `+ cadastrar` button if there is no valid token for the `iScholar <> Moodle Authentication` service.
+* To create a new token, select the `Autenticação iScholar <> Moodle` on the `Integração` field and optionally set an expiration date for this token (you can leave it blank in order to create a permanent token). Click on the `Salvar` button.
+![Image-6](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image6.png)
 
 * Once the token is generated, you will be redirected to the previous page. Click on the icon shown in the figure below to copy the created token.
+![Image-7](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image7.png)
 
-* Back in your Moodle site, in the `Site Administration` screen, `Plugins`, click on the `iScholar Authentication <> Moodle` plugin link to access the settings page.
+* Back in your Moodle site, in the `Site Administration` screen, `Plugins`, click on the `iScholar <> Moodle Authentication` plugin link to access the settings page.
+![Image-8](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image8.png)
 
-* In the plugin settings screen that opens (figure below), check the `Enabled` option, paste the copied token into the text box of the `iScholar Token` field and click `Save changes`. 
+* In the plugin settings screen that opens (figure below), check the `Enabled` option, paste the copied token into the text box of the `Token from iScholar` field and click `Save changes`. 
+![Image-9](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image9.png)
 
 Following the above procedure the plugin will automatically configure both Moodle and iScholar systems. To check the configuration status and ensure its correctness, simply access this plugin configuration page again. At the bottom of the page you should see something like the following figure: 
+![Image-10](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image10.png)
 
 If any of the items in the `Configuration Status` fails, check if the token in use is valid and click on the `Fix configurations` button that will appear right below the last item. The plugin should automatically fix the flaws.
 
 Once the integration is enabled and correctly configured, the student and teacher panels on theirs iScholar interfaces will now display the `Moodle` item in the options menu (left column of the page). By clicking on the item, the student or teacher will be automatically authenticated and redirected to their Moodle page. 
+
