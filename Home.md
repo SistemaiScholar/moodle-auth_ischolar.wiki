@@ -35,7 +35,7 @@ After the procedure described above, you will have installed the plugin. Now it 
 * Click the `Gerenciar tokens` button.
 ![Image-5](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image5.png)
 
-* On the Token Management page, click the `+ cadastrar` button if there is no valid token for the `iScholar <> Moodle Authentication` service.
+* On the Token Management page, click the `+ cadastrar` button if there is no valid token for the `Autenticação iScholar <> Moodle` in the `serviço` column.
 * To create a new token, select the `Autenticação iScholar <> Moodle` on the `Integração` field and optionally set an expiration date for this token (you can leave it blank in order to create a permanent token). Click on the `Salvar` button.
 ![Image-6](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image6.png)
 
@@ -57,7 +57,7 @@ Once the integration is enabled and correctly configured, the student and teache
 
 ## Deactivating the integration
 
-To disable the `iScholar <> Moodle Authentication` integration, go to the plugin settings page in Moodle and uncheck the Enabled option, as shown in the figure below, and click the Save Changes button. This procedure will disable integration in both Moodle and your iScholar. 
+To disable the **iScholar <> Moodle Authentication** integration, go to the plugin settings page in Moodle and uncheck the `Enabled` option, as shown in the figure below, and click the `Save Changes` button. This procedure will disable integration in both Moodle and your iScholar. 
 ![Image-11](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image11.png)
 
 Note that this procedure will not uninstall the plugin, only deactivate it. To uninstall the plugin go to `Site administration` / `Plugins` / `Plugins overview`, search for the `iScholar <> Moodle Authentication` plugin and click on `uninstall`. Keep in mind that it will only be possible to uninstall the plugin if no user account is using it as an authentication method, otherwise you must change the authentication method for those accounts first. 
@@ -67,6 +67,6 @@ Note that this procedure will not uninstall the plugin, only deactivate it. To u
 Please be aware that for a student or teacher to be able to authenticate to Moodle through their iScholar interfaces it is necessary that: 
 
 * The student or teacher has a Moodle account as well as an iScholar account.
-* The email address registered in both accounts is the same.
+* The e-mail address registered in both accounts is the same.
 + The authentication method selected in the Moodle account is `iScholar <> Moodle Authentication` (as illustrated in the figure below). A user's Moodle account can be accessed via the `Site Administration` / `Users` / `Accounts` / `Browse list of users` 
 ![Image-12](https://github.com/SistemaiScholar/moodle-auth_ischolar/blob/main/docs/image12.png)
