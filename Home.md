@@ -76,21 +76,21 @@ Please be aware that for a student or teacher to be able to authenticate to Mood
 
 The ** iScholar <> Moodle Authentication ** plugin has been successfully executed in the following versions:
 
-* **Moodle 3.0.10** with PHP 5.6.40 and MySQL 5.7.31.
-* **Moodle 3.1.18** with PHP 5.6.40 and MySQL 5.7.31.
-* **Moodle 3.2.9** with PHP 5.6.40 and MySQL 5.7.31.
-* **Moodle 3.3.9+** with PHP 5.6.40 and MySQL 5.7.31.
-* **Moodle 3.4.9** with PHP 7.1.33 and MySQL 5.7.31.
-* **Moodle 3.5.18** with PHP 7.1.33 and MySQL 5.7.31.
-* **Moodle 3.6.10** with PHP 7.1.33 and MySQL 5.7.31.
-* **Moodle 3.7.2** with PHP 7.1.33 and MySQL 5.7.31.
-* **Moodle 3.7.9** with PHP 7.1.33 and MySQL 5.7.31.
-* **Moodle 3.8.9** with PHP 7.1.33 and MySQL 5.7.31.
-* **Moodle 3.8.9** with PHP 7.4.8 and MySQL 5.7.31.
-* **Moodle 3.9.10+** with PHP 7.4.8 and MySQL 5.7.31.
-* **Moodle 3.10.7+** with PHP 7.4.8 and MySQL 5.7.31.
-* **Moodle 3.11.3+** with PHP 7.4.8 and MySQL 5.7.31.
-* **Moodle 3.11.3+** with PHP 8.0.12 and MySQL 5.7.31.
+* `Moodle 3.0.10` with `PHP 5.6.40` and `MySQL 5.7.31`.
+* `Moodle 3.1.18` with `PHP 5.6.40` and `MySQL 5.7.31`.
+* `Moodle 3.2.9` with `PHP 5.6.40` and `MySQL 5.7.31`.
+* `Moodle 3.3.9+` with `PHP 5.6.40` and `MySQL 5.7.31`.
+* `Moodle 3.4.9` with `PHP 7.1.33` and `MySQL 5.7.31`.
+* `Moodle 3.5.18` with `PHP 7.1.33` and `MySQL 5.7.31`.
+* `Moodle 3.6.10` with `PHP 7.1.33` and `MySQL 5.7.31`.
+* `Moodle 3.7.2` with `PHP 7.1.33` and `MySQL 5.7.31`.
+* `Moodle 3.7.9` with `PHP 7.1.33` and `MySQL 5.7.31`.
+* `Moodle 3.8.9` with `PHP 7.1.33` and `MySQL 5.7.31`.
+* `Moodle 3.8.9` with `PHP 7.4.8` and `MySQL 5.7.31`.
+* `Moodle 3.9.10+` with `PHP 7.4.8` and `MySQL 5.7.31`.
+* `Moodle 3.10.7+` with `PHP 7.4.8` and `MySQL 5.7.31`.
+* `Moodle 3.11.3+` with `PHP 7.4.8` and `MySQL 5.7.31`.
+* `Moodle 3.11.3+` with `PHP 8.0.12` and `MySQL 5.7.31`.
 
-Moodle versions 3.4.9, 3.5.18, 3.6.10, 3.7.2 e 3.7.9 do not support PHP 7.4.8.<br/>
-Moodle versions 3.8.9, 3.9.10+ e 3.10.7+ do not supoort PHP 8.0.12.
+Moodle versions `3.4.9`, `3.5.18`, `3.6.10`, `3.7.2` e `3.7.9` do not support `PHP 7.4.8`.<br/>
+Moodle versions `3.8.9`, `3.9.10+` e `3.10.7+` do not supoort `PHP 8.0.12`.
