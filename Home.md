@@ -74,7 +74,7 @@ Please be aware that for a student or teacher to be able to authenticate to Mood
 
 ## Suported versions
 
-The ** iScholar <> Moodle Authentication ** plugin has been successfully executed in the following versions:
+The **iScholar <> Moodle Authentication** plugin has been successfully executed in the following versions:
 
 * `Moodle 3.0.10` with `PHP 5.6.40` and `MySQL 5.7.31`.
 * `Moodle 3.1.18` with `PHP 5.6.40` and `MySQL 5.7.31`.
