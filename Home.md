@@ -1,1 +1,1 @@
-Read the readme file.
+Instructions are in the README file.
